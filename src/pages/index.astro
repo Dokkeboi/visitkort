@@ -1,0 +1,62 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import Button from '../components/Button.astro';
+import Link from '../components/Link.astro';
+import { Image } from 'astro:assets';
+import thumbsup from "../assets/images/thumbsup.png";
+---
+<MainLayout title="Titel">
+	<!-- <article>
+		<h1>Index overskrift</h1>
+		<Button>Klik!</Button>
+		<p>Link til <Link href="https://www.kea.dk" target="_blank">En anden side</Link></p>
+		<Image src={thumbsup} alt=""></Image>
+	</article> -->
+
+	<div class="grid gap-20 ">
+	<section class="place-self-center">
+		<div class="inline-flex gap-40 border-5 w-250 p-5">
+			<div class="justify-items-center border-5 w-40 h-44">
+				<img class="h-full w-full object-none" src="https://placehold.co/157x278" />
+			</div>
+			<div class="inline-flex flex-col justify-center items-center gap-0.5">
+				<p>Asger Dokkedal</p>
+				<p>Multimediedesigner</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="place-self-center">
+		<div class="border-5 inline-flex justify-between items-center w-250 gap-40 p-5">
+			<div class="inline-flex flex-col justify-center items-start gap-2.5 border-5">
+				<h1 class="place-self-center">Om Mig</h1>
+				<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error suscipit nostrum animi numquam in aliquam explicabo. Perferendis sint exercitationem delectus?</p>
+			</div>
+
+<div class="relative flex items-center justify-center border-5 w-full">
+
+  <div class="flex flex-col items-center gap-6 transform rotate-135">
+    
+
+    <div class="p-3 rounded-md transform -rotate-45 border-5">
+      <div class="w-6 h-6" />
+    </div>
+
+    <div class=" p-3 rounded-md transform -rotate-45 border-5">
+      <div class="w-6 h-6" />
+    </div>
+
+    <div class=" p-3 rounded-md transform -rotate-45 border-5">
+      <div class="w-6 h-6" />
+    </div>
+
+    <div class="p-3 rounded-md transform -rotate-45 border-5">
+      <div class="w-6 h-6" />
+    </div>
+  </div>
+</div>
+
+		</div>
+	</section>
+	</div>
+</MainLayout>
